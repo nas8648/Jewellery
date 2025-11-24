@@ -1,0 +1,27 @@
+{% extends 'Jewellery/base.html' %}
+{% block content %}
+
+<!-- Product Cards Section -->
+<div class="container-fluid py-5 bg-light">
+  <h2 class="text-center mb-5 fw-bold text-dark">Our Exquisite Collection</h2>
+
+  <div class="d-flex justify-content-center flex-wrap gap-4 px-3">
+
+    {% for product in products %}
+    <div class="card text-center p-3 bg-dark text-light shadow-lg border-0" 
+         style="width: 18rem; transition: all 0.4s ease;">
+      <img src="{{ product.img_url }}" class="card-img-top rounded-3" 
+           alt="{{ product.title }}" 
+           style="height: 250px; object-fit: cover;">
+      <div class="card-body">
+        <h5 class="fw-bold">{{ product.title }}</h5>
+        <p class="text-secondary small">{{ product.content }}</p>
+        <a href="#" class="btn btn-danger px-4 mt-2">Learn More</a>
+      </div>
+    </div>
+    {% endfor %}
+
+  </div>
+</div>
+
+{% endblock %}

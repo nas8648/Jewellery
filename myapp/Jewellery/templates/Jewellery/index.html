@@ -1,0 +1,44 @@
+{% extends 'Jewellery/base.html' %}
+
+{% block content %}
+<!-- Hero Section -->
+<div class="container-fluid text-light d-flex flex-wrap flex-lg-nowrap align-items-center justify-content-between py-5 px-4" 
+     style="min-height: 650px; background: linear-gradient(135deg, #1a1a1a, #2b2b2b); overflow: hidden;">
+
+    <!-- Left Content -->
+    <div class="p-5" style="max-width: 600px; animation: fadeInLeft 1.5s ease;">
+        <h1 class="display-4 fw-bold mb-3">
+            Discover <span class="text-warning">Veloura Jewels</span>
+        </h1>
+        <h4 class="mb-4 fw-semibold text-light-50">Luxury • Elegance • Timeless Beauty</h4>
+        <p class="lead mb-4 text-secondary" style="line-height: 1.8;">
+            Unveil your inner shine with <span class="text-warning fw-semibold">Veloura</span>.  
+            Our masterfully crafted pieces combine traditional artistry with modern design — 
+            creating jewellery that celebrates your story with grace, brilliance, and distinction.  
+            From everyday elegance to timeless treasures, we redefine sophistication.
+        </p>
+        <div class="d-flex gap-3 mt-3">
+            <button type="button" class="btn btn-warning text-dark fw-semibold px-4 py-2 shadow-sm" 
+                    style="border-radius: 25px; transition: 0.3s;">
+                Shop Now
+            </button>
+            <button type="button" class="btn btn-outline-light px-4 py-2 fw-semibold" 
+                    style="border-radius: 25px; transition: 0.3s;">
+                Explore Collections
+            </button>
+        </div>
+    </div>
+
+    <!-- Right Image -->
+    <div class="p-4 d-flex justify-content-center align-items-center" style="animation: fadeInRight 1.5s ease;">
+        <img src="https://picsum.photos/550/550" 
+             alt="Veloura Jewels" 
+             class="img-fluid rounded-4 shadow-lg"
+             style="max-width: 500px; height: auto; object-fit: cover; transform: scale(1); transition: transform 0.6s ease-in-out;"
+             onmouseover="this.style.transform='scale(1.05)';"
+             onmouseout="this.style.transform='scale(1)';">
+    </div>
+</div>
+
+
+{% endblock %}

@@ -1,0 +1,97 @@
+{% extends 'Jewellery/base.html' %}
+{% block content %}
+
+<!-- About Section -->
+<div class="container-fluid py-5 px-4 d-flex justify-content-center align-items-center flex-wrap flex-lg-nowrap bg-light" 
+     style="min-height: 500px;">
+  
+  <!-- Left Image -->
+  <div class="p-4 text-center">
+    <img src="https://picsum.photos/400/400" alt="Veloura Image" 
+         class="img-fluid rounded-4 shadow-lg" 
+         style="max-width: 350px; height: auto; object-fit: cover; transition: transform 0.4s ease-in-out;">
+  </div>
+
+  <!-- Right Content -->
+  <div class="p-4 p-lg-5 text-center text-lg-start" style="max-width: 600px;">
+    <h3 class="fw-bold mb-3 text-dark">Discover the Essence of <span class="text-danger">Veloura</span></h3>
+    <p class="text-secondary fs-5" style="line-height: 1.8;">
+      At <span class="fw-semibold text-danger">Veloura Jewels</span>, every piece tells a story of elegance and timeless beauty. 
+      Our exquisite designs blend traditional craftsmanship with modern artistry, creating jewellery that reflects 
+      sophistication and grace. From delicate everyday pieces to stunning statement collections, 
+      Veloura celebrates your unique sparkle with purity, precision, and passion. 
+      Elevate every occasion with the brilliance of Veloura.
+    </p>
+    <button type="button" class="btn btn-danger px-4 py-2 mt-2 shadow-sm">
+      Read More
+    </button>
+  </div>
+</div>
+
+
+<!-- Extended About Section -->
+<div class="container py-5 px-4 text-center text-lg-start">
+  <div class="row align-items-center">
+    
+    <!-- Left Content -->
+    <div class="col-lg-6 mb-4 mb-lg-0">
+      <h3 class="fw-bold text-dark mb-3">Our Craftsmanship & Heritage</h3>
+      <p class="text-secondary fs-5" style="line-height: 1.8;">
+        Every design at <span class="text-danger fw-semibold">Veloura</span> is more than just jewellery — 
+        it’s a masterpiece crafted by skilled artisans with decades of experience. 
+        Our process combines intricate handwork, precision technology, and a deep understanding 
+        of the artistry behind fine jewellery. From selecting the purest metals to setting the most brilliant stones, 
+        we ensure every detail meets the highest standards of beauty and durability.
+      </p>
+      <p class="text-secondary fs-5" style="line-height: 1.8;">
+        With roots in India’s rich jewellery-making tradition, Veloura continues to honor its legacy 
+        while embracing contemporary trends. Our collections are a perfect balance of cultural richness 
+        and modern sophistication — making each piece truly timeless.
+      </p>
+    </div>
+
+    <!-- Right Image -->
+    <div class="col-lg-6 text-center">
+      <img src="https://picsum.photos/450/350" 
+           alt="Craftsmanship at Veloura" 
+           class="img-fluid rounded-4 shadow-lg"
+           style="object-fit: cover; max-width: 100%; transition: transform 0.5s ease;">
+    </div>
+  </div>
+</div>
+
+
+<!-- Trust Section -->
+<div class="container-fluid py-5 bg-dark text-light text-center">
+  <div class="row justify-content-center">
+    <div class="col-lg-8">
+      <h3 class="fw-bold text-warning mb-3">Why Choose Veloura?</h3>
+      <p class="fs-5 text-secondary mb-4">
+        We believe jewellery is not just an ornament — it’s a reflection of who you are. 
+        That’s why we bring you designs that blend authenticity, craftsmanship, and trust. 
+        Our customers are our inspiration, and every piece we create is made to last a lifetime.
+      </p>
+
+      <div class="d-flex justify-content-center flex-wrap gap-4">
+        <div class="p-3 border rounded-4 bg-light text-dark shadow-sm" style="width: 220px;">
+          <h5 class="fw-bold">💎 100% Certified</h5>
+          <p class="small text-secondary mb-0">Every piece comes with a guarantee of purity and quality.</p>
+        </div>
+        <div class="p-3 border rounded-4 bg-light text-dark shadow-sm" style="width: 220px;">
+          <h5 class="fw-bold">✨ Custom Designs</h5>
+          <p class="small text-secondary mb-0">Tailor-made jewellery that brings your imagination to life.</p>
+        </div>
+        <div class="p-3 border rounded-4 bg-light text-dark shadow-sm" style="width: 220px;">
+          <h5 class="fw-bold">🚚 Free Shipping</h5>
+          <p class="small text-secondary mb-0">Enjoy complimentary delivery on all domestic orders.</p>
+        </div>
+        <div class="p-3 border rounded-4 bg-light text-dark shadow-sm" style="width: 220px;">
+          <h5 class="fw-bold">🤝 Lifetime Support</h5>
+          <p class="small text-secondary mb-0">We’re always here for maintenance, repair, or resizing.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

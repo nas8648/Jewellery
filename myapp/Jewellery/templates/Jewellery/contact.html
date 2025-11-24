@@ -1,0 +1,70 @@
+{% extends 'Jewellery/base.html' %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="d-flex justify-content-center flex-column align-items-center">
+        <h2 class="text-center mb-4">Contact Veloura Jewels</h2>
+        <p class="text-center mb-5">
+            Have questions or want to inquire about our jewellery collections? Fill out the form below and we’ll get back to you shortly.
+        </p>
+
+        <div class="row justify-content-center w-100">
+            <!-- Contact Form -->
+            <div class="col-lg-6">
+                <div class="card shadow p-4">
+                    <!-- Error messages -->
+                    {% for field in form %}
+                        {% if field.errors %}
+                            <div class="col-12 mb-2">
+                                <span class="fw-bold">{{ field.label_tag }}</span>
+                                {% for error in field.errors %}
+                                    <span class="text-danger"> {{ error }} </span>
+                                {% endfor %}
+                            </div>
+                        {% endif %}
+                    {% endfor %}
+
+                    <!-- Success message -->
+                    {% if success_message %}
+                        <div class="alert alert-success" role="alert">
+                            {{ success_message }}
+                        </div>
+                    {% endif %}
+
+                    <form method="post" action="" class="row g-3">
+                        {% csrf_token %}
+                        <div class="col-md-12">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" name="name" value="{{ name }}" placeholder="Your full name" required>
+                        </div>
+
+                        <div class="col-md-12">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" name="email" value="{{ email }}" placeholder="Your email address" required>
+                        </div>
+
+                        <div class="col-12">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" name="message" rows="5" placeholder="Write your message here..." required>{{ message }}</textarea>
+                        </div>
+
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-danger w-100">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-lg-4 mt-4 mt-lg-0">
+                <div class="card shadow p-4 bg-dark text-light">
+                    <h5 class="mb-3">Our Contact Details</h5>
+                    <p><i class="fa-solid fa-location-dot me-2"></i>123 Veloura Street, Coimbatore, India</p>
+                    <p><i class="fa-solid fa-phone me-2"></i>+91 98765 43210</p>
+                    <p><i class="fa-solid fa-envelope me-2"></i>info@velourajewels.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
